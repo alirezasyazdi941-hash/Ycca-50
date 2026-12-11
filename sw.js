@@ -1,5 +1,5 @@
 /* Yazdi-YCCA-APCA-Lab Offline Service Worker (6db00be0a9bf) */
-const CACHE_NAME = "yazdi-ycca-apca-v3-nlc";
+const CACHE_NAME = "yazdi-ycca-apca-v3-nlc-xl";
 const PRECACHE_URLS = [
   "./",
   "./CHANGELOG.md",
@@ -20,6 +20,8 @@ const PRECACHE_URLS = [
   "./icon.svg",
   "./index.html",
   "./nlc.html",
+  "./nlc-logic-train.json",
+  "./nlc-logic-val.json",
   "./manifest.webmanifest",
   "./ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm.part00",
   "./ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm.part01",

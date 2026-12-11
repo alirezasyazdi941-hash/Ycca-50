@@ -3,6 +3,10 @@
 **Author:** Alireza Pourhossein Yazdi  
 **Repository:** `Yazdi-YCCA-APCA-Lab` (`https://alirezasyazdi941-hash.github.io/YCCA-APCA/`)
 
+## [2.2.0] — XL preset + logic starter datasets (v5.1)
+- Added preset `xl` (50,527,584 trainable params, ~771 MB estimated training heap) to model tables, hardware probe, preset buttons and Progressive Scale → XL.
+- Added `nlc-logic-train.json` / `nlc-logic-val.json` (bilingual, schema v1.0, leakage-checked against built-in data).
+
 ## [2.1.0] — NLC integration (v5)
 - Added `nlc.html`: YCCA Neural Language Core with a headless postMessage API (`?headless=1`, namespace `nononick-nlc`) that loads the newest checkpoint from IndexedDB `ycca-neural-db` and returns category, relations, uncertainty and next-token candidates.
 - `bridge.js` queries NLC in parallel with each `ask` and attaches `res.nlc` (6 s timeout, never blocks the answer).
